@@ -1,0 +1,13 @@
+dn: uid=jdoe,ou=Usuarios,dc=antoniotorres,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: John Doe
+sn: Doe
+uid: jdoe
+uidNumber: 1001
+gidNumber: 2000
+homeDirectory: /home/jdoe
+loginShell: /bin/bash
+mail: jdoe@antoniotorres.test
+userPassword: {SSHA}gKlUwDyohUHobvwC8QfUvlQxL+H7Oydi
