@@ -1,0 +1,8 @@
+# Carpeta interna de Vagrant (no se sube)
+.vagrant/
+
+# Configuración de Apache con la contraseña en texto claro (no se sube)
+ldap-auth.conf
+
+# Logs
+*.log
